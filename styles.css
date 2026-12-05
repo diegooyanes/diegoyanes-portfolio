@@ -184,12 +184,14 @@ img {
   position: relative;
   display: flex;
   align-items: center;
+  justify-content: center;
   min-height: 650px;
   padding-block: 100px;
 }
 
 .hero-copy {
-  max-width: 900px;
+  width: min(100%, 1000px);
+  text-align: center;
 }
 
 .eyebrow,
@@ -207,6 +209,7 @@ img {
 .eyebrow {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   margin-bottom: 26px;
   color: #93c5fd;
@@ -221,7 +224,8 @@ img {
 }
 
 .hero h1 {
-  max-width: 820px;
+  max-width: 1000px;
+  margin-inline: auto;
   margin-bottom: 26px;
   font-size: clamp(3rem, 6vw, 5.65rem);
   font-weight: 720;
@@ -237,7 +241,8 @@ img {
 }
 
 .hero-intro {
-  max-width: 700px;
+  max-width: 760px;
+  margin-inline: auto;
   margin-bottom: 0;
   color: var(--slate-300);
   font-size: 1.1rem;
@@ -247,7 +252,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin: 24px 0 0;
+  margin: 24px auto 0;
   padding: 8px 12px;
   color: #dbeafe;
   background: rgba(37, 99, 235, 0.14);
@@ -264,6 +269,7 @@ img {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   margin-top: 36px;
 }

@@ -23,7 +23,7 @@ DELIVERABLES.mkdir(exist_ok=True)
 PORTFOLIO_URL = "https://diegooyanes.github.io/diegoyanes-portfolio/"
 PLANNER_URL = "https://github.com/diegooyanes/student-task-planner"
 PLANNER_DEMO_URL = "https://student-task-planner-nine.vercel.app/"
-TILE_URL = "https://github.com/diegooyanes/diegoyanes-portfolio/tree/main/projects/tile-floor-pattern"
+TILE_URL = "https://leetcode.com/playground/WR2FTvPo"
 
 
 def pdf_resume(output_path: Path) -> None:
@@ -115,7 +115,7 @@ def pdf_resume(output_path: Path) -> None:
         ),
         (
             f'<link href="{TILE_URL}">Tile Floor Pattern</link> | Algorithms | 2026',
-            "Python | Dynamic Programming | Unit Testing",
+            "Python | Dynamic Programming | Algorithm Analysis",
             "Implemented a Python domino-tiling algorithm using bottom-up dynamic programming and explained its complexity and edge cases in a technical interview.",
         ),
         (
@@ -172,6 +172,9 @@ def set_doc_defaults(doc: Document) -> None:
         style.font.color.rgb = RGBColor(0, 0, 0)
         style.paragraph_format.space_before = Pt(8)
         style.paragraph_format.space_after = Pt(5)
+
+    styles["Heading 1"].paragraph_format.space_before = Pt(12)
+    styles["Heading 1"].paragraph_format.space_after = Pt(6)
 
     title_properties = styles["Title"]._element.get_or_add_pPr()
     title_border = title_properties.find(qn("w:pBdr"))
@@ -236,12 +239,13 @@ def add_resume_content(doc: Document) -> None:
     doc.add_heading("Projects", level=1)
     project_data = [
         ("Student Task Planner", PLANNER_URL, "React, TypeScript, Supabase, PostgreSQL, Vitest, and Vercel", "Built a responsive React and TypeScript task planner with Supabase authentication, user-specific CRUD, and an external holiday API."),
-        ("Tile Floor Pattern", TILE_URL, "Python, dynamic programming, and unit testing", "Implemented a Python domino-tiling algorithm using bottom-up dynamic programming and explained its complexity and edge cases in a technical interview."),
+        ("Tile Floor Pattern", TILE_URL, "Python, dynamic programming, and algorithm analysis", "Implemented a Python domino-tiling algorithm using bottom-up dynamic programming and explained its complexity and edge cases in a technical interview."),
         ("Survival Scenario Database", None, "MySQL, SQL, and relational design", "Designed a relational database and wrote queries to add, retrieve, group, update, and clean scenario records."),
         ("Offline AI Document Assistant", None, "Python and offline RAG architecture", "Designed an offline-first architecture for local document ingestion, retrieval, and citation-grounded responses."),
     ]
     for name, url, tech, description in project_data:
         p = doc.add_paragraph()
+        p.paragraph_format.space_before = Pt(4)
         if url:
             add_hyperlink(p, name, url)
         else:
@@ -255,10 +259,11 @@ def add_resume_content(doc: Document) -> None:
     p = doc.add_paragraph()
     p.add_run("Student Dining Services Worker, York University | Aug 2024-May 2025\n").bold = True
     p.add_run("Prepared and served food, operated checkout, restocked supplies, and maintained clean service areas in a fast-paced campus environment.")
+    p.paragraph_format.space_after = Pt(8)
     p = doc.add_paragraph()
     p.add_run("Soccer Team Leadership Group Member, Union Commonwealth University | Fall 2026-Present\n").bold = True
     p.add_run("Support teammates with questions and concerns and communicate player perspectives to the coaching staff.")
-    p.paragraph_format.space_before = Pt(6)
+    p.paragraph_format.space_before = Pt(2)
 
     doc.add_heading("Additional Information", level=1)
     doc.add_paragraph("Spanish (native) | English (professional working proficiency; undergraduate studies completed in English)")
@@ -327,10 +332,8 @@ def reflection_docx(course: str, output_path: Path) -> None:
             "ability to connect an implementation to its correctness and complexity."
         )
         source = doc.add_paragraph()
-        source.add_run("Project links: ")
-        add_hyperlink(source, "Portfolio repository", TILE_URL)
-        source.add_run(" | ")
-        add_hyperlink(source, "LeetCode Playground", "https://leetcode.com/playground/WR2FTvPo")
+        source.add_run("Project link: ")
+        add_hyperlink(source, "LeetCode Playground", TILE_URL)
 
     doc.add_page_break()
     add_resume_content(doc)
