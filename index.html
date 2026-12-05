@@ -13,7 +13,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Diego Yanes Garcia, home">
+      <a class="brand" href="#home" aria-label="DY — Diego Yanes Garcia, home">
         <span class="brand-mark" aria-hidden="true">DY</span>
         <span class="brand-name">Diego Yanes Garcia</span>
       </a>
@@ -48,29 +48,6 @@
           </div>
         </div>
 
-        <aside class="profile-card" aria-label="Profile overview">
-          <div class="profile-card-top">
-            <span class="profile-label">Profile / 2026</span>
-            <span class="profile-index">01</span>
-          </div>
-          <div class="profile-photo">
-            <img src="assets/diego-yanes-profile.png" alt="Portrait of Diego Yanes Garcia" width="1024" height="1280">
-          </div>
-          <dl class="profile-details">
-            <div>
-              <dt>Focus</dt>
-              <dd>Software Engineering</dd>
-            </div>
-            <div>
-              <dt>Education</dt>
-              <dd>B.S. Computer Science</dd>
-            </div>
-            <div>
-              <dt>Graduation</dt>
-              <dd>May 2027</dd>
-            </div>
-          </dl>
-        </aside>
       </div>
     </section>
 
@@ -83,7 +60,7 @@
 
         <div class="section-content about-content">
           <p class="lead">I am a Computer Science student at Union Commonwealth University, expecting to graduate in May 2027. I am from Tenerife, Spain, and I am working toward a career in software engineering.</p>
-          <p>I enjoy creating practical applications and learning how technology can make information easier to use. My approach is straightforward: break a large problem into smaller steps, test the work, and improve it based on what I learn.</p>
+          <p>I enjoy building practical applications, explaining algorithms clearly, and turning raw data into useful information. My approach is straightforward: break a large problem into smaller steps, test the work, and improve it based on what I learn.</p>
           <p>Outside the classroom, I play collegiate soccer and serve in my team’s leadership group. These experiences have strengthened my teamwork, communication, and ability to stay focused on a shared goal.</p>
 
           <div class="principles" aria-label="Working principles">
@@ -165,28 +142,35 @@
             <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
             <div>
               <h3>Languages</h3>
-              <p>Python, JavaScript, SQL, C++</p>
+              <p>Python, TypeScript, JavaScript, SQL, C++</p>
             </div>
           </article>
           <article class="skill-group">
             <div class="skill-icon" aria-hidden="true">WEB</div>
             <div>
-              <h3>Web &amp; Data</h3>
-              <p>HTML, CSS, React, Firebase, Cloud Firestore, MySQL</p>
+              <h3>Frontend</h3>
+              <p>HTML, CSS, React, Vite, React Router, React Context</p>
             </div>
           </article>
           <article class="skill-group">
-            <div class="skill-icon" aria-hidden="true">DEV</div>
+            <div class="skill-icon" aria-hidden="true">DATA</div>
             <div>
-              <h3>Tools &amp; Libraries</h3>
-              <p>Git, GitHub, VS Code, pandas, scikit-learn, Matplotlib</p>
+              <h3>Backend &amp; Data</h3>
+              <p>Supabase Auth, PostgreSQL, Row Level Security, SQLite, FastAPI, REST APIs</p>
+            </div>
+          </article>
+          <article class="skill-group">
+            <div class="skill-icon" aria-hidden="true">TEST</div>
+            <div>
+              <h3>Tools &amp; Testing</h3>
+              <p>Git, GitHub, VS Code, Vitest, React Testing Library, Vercel</p>
             </div>
           </article>
           <article class="skill-group">
             <div class="skill-icon" aria-hidden="true">TEAM</div>
             <div>
               <h3>Professional</h3>
-              <p>Problem solving, teamwork, communication, time management</p>
+              <p>Problem solving, teamwork, communication, technical explanation, time management</p>
             </div>
           </article>
         </div>
@@ -200,7 +184,7 @@
             <p class="section-number section-number-light">04 / Selected work</p>
             <h2>Projects built to learn,<br>test, and improve.</h2>
           </div>
-          <p>Two projects that demonstrate practical application development and data-driven problem solving.</p>
+          <p>Three projects that demonstrate frontend development, algorithmic problem solving, and backend data work.</p>
         </div>
 
         <div class="projects-list">
@@ -209,27 +193,35 @@
             <div class="project-body">
               <div class="project-title-row">
                 <div>
-                  <p class="card-kicker">Real-time web application</p>
-                  <h3>CanaryChat</h3>
+                  <p class="card-kicker">Frontend development</p>
+                  <h3>Student Task Planner</h3>
                 </div>
-                <a class="project-link" href="https://github.com/diegooyanes/CanaryChat" target="_blank" rel="noopener noreferrer" aria-label="View CanaryChat on GitHub">GitHub <span aria-hidden="true">↗</span></a>
-              </div>
-              <p>A real-time messaging application with Google sign-in, user search, and conversations synchronized through Cloud Firestore.</p>
-              <div class="project-details">
-                <div>
-                  <span>Role</span>
-                  <p>Built the React application and connected it to Firebase.</p>
-                </div>
-                <div>
-                  <span>Learning</span>
-                  <p>Authentication, live data, and user connection states.</p>
+                <div class="project-links">
+                  <a class="project-link" href="https://student-task-planner-nine.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the Student Task Planner live demo">Live demo <span aria-hidden="true">↗</span></a>
+                  <a class="project-link" href="https://github.com/diegooyanes/student-task-planner" target="_blank" rel="noopener noreferrer" aria-label="View Student Task Planner on GitHub">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
-              <ul class="tech-list" aria-label="CanaryChat technologies">
-                <li>React</li>
-                <li>JavaScript</li>
-                <li>Firebase</li>
-                <li>Vite</li>
+              <p>I built a responsive application that keeps assignments from Rize, Canvas, and other classes in one place. Users can sign in, create and edit tasks, filter by status, mark work complete, and review upcoming deadlines and U.S. holidays.</p>
+              <figure class="project-media project-media-wide">
+                <img src="assets/projects/student-task-planner-home.png" alt="Student Task Planner home page showing task counts, upcoming deadlines, and U.S. holidays" width="1917" height="927">
+                <figcaption>Home dashboard and upcoming deadlines</figcaption>
+              </figure>
+              <div class="project-details project-details-three">
+                <div>
+                  <span>Contribution</span>
+                  <p>Built the React and TypeScript interface, Supabase authentication, user-specific task operations, and responsive layouts. I used AI as a learning aid, reviewed the code, and personally tested the flows.</p>
+                </div>
+                <div>
+                  <span>Challenge</span>
+                  <p>Kept sessions, task lists, and summaries synchronized across routes while Supabase Row Level Security restricted each account to its own records.</p>
+                </div>
+                <div>
+                  <span>Verification</span>
+                  <p>The project records 15 passing tests plus successful lint and production build checks on December 2, 2026.</p>
+                </div>
+              </div>
+              <ul class="tech-list" aria-label="Student Task Planner technologies">
+                <li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Vitest</li><li>Vercel</li>
               </ul>
             </div>
           </article>
@@ -239,27 +231,66 @@
             <div class="project-body">
               <div class="project-title-row">
                 <div>
-                  <p class="card-kicker">Machine-learning project</p>
-                  <h3>Gold Price Predictor</h3>
+                  <p class="card-kicker">Algorithms</p>
+                  <h3>Tile Floor Pattern</h3>
                 </div>
-                <a class="project-link" href="https://github.com/diegooyanes/goldcast-ml" target="_blank" rel="noopener noreferrer" aria-label="View CanaryChat on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/diegooyanes/diegoyanes-portfolio/tree/main/projects/tile-floor-pattern" target="_blank" rel="noopener noreferrer" aria-label="View Tile Floor Pattern code and explanation on GitHub">Code <span aria-hidden="true">↗</span></a>
+                  <a class="project-link" href="https://leetcode.com/playground/WR2FTvPo" target="_blank" rel="noopener noreferrer" aria-label="Open the Tile Floor Pattern solution on LeetCode">LeetCode <span aria-hidden="true">↗</span></a>
+                </div>
               </div>
-              <p>A machine-learning project that predicts gold prices using historical data, rolling averages, returns, and volatility.</p>
+              <p>I implemented a Python algorithm that counts the ways to cover a 2-by-n floor with 2-by-1 dominoes. The final solution uses bottom-up dynamic programming instead of repeating the same recursive calculations.</p>
+              <figure class="project-media">
+                <img src="assets/projects/tile-floor-pattern.svg" alt="Three valid domino arrangements for a two by three floor" width="1200" height="675">
+                <figcaption>The three valid arrangements for a 2-by-3 floor</figcaption>
+              </figure>
               <div class="project-details">
                 <div>
-                  <span>Role</span>
-                  <p>Prepared the data, trained a Random Forest model, and compared it with a baseline.</p>
+                  <span>Contribution</span>
+                  <p>Derived the recurrence, implemented the iterative solution, tested six edge and example cases, and explained the tradeoffs in a technical interview.</p>
                 </div>
                 <div>
-                  <span>Learning</span>
-                  <p>Time-aware evaluation and the importance of a simple baseline.</p>
+                  <span>Challenge</span>
+                  <p>Reduced exponential repeated work to O(n) time while keeping only the two previous counts, for O(1) auxiliary values.</p>
                 </div>
               </div>
-              <ul class="tech-list" aria-label="Gold Price Predictor technologies">
-                <li>Python</li>
-                <li>pandas</li>
-                <li>scikit-learn</li>
-                <li>Matplotlib</li>
+              <ul class="tech-list" aria-label="Tile Floor Pattern technologies">
+                <li>Python</li><li>Dynamic programming</li><li>Algorithm analysis</li><li>Unit testing</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-number" aria-hidden="true">03</div>
+            <div class="project-body">
+              <div class="project-title-row">
+                <div>
+                  <p class="card-kicker">Backend and data</p>
+                  <h3>Soccer Stats Pipeline + API</h3>
+                </div>
+                <a class="project-link" href="https://github.com/diegooyanes/soccer-stats-pipeline" target="_blank" rel="noopener noreferrer" aria-label="View Soccer Stats Pipeline and API on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+              <p>I built a repeatable Python ETL pipeline that loads international match results and goal events from CSV into SQLite, validates the relationships, and exposes match and goal data through FastAPI.</p>
+              <figure class="project-media">
+                <img src="assets/projects/soccer-stats-query.svg" alt="Executed SQL query result listing leading international teams by total goals" width="1200" height="675">
+                <figcaption>Verified SQL result after loading 49,945 matches</figcaption>
+              </figure>
+              <div class="project-details project-details-three">
+                <div>
+                  <span>Contribution</span>
+                  <p>Designed the SQLite schema, wrote the ETL and quality checks, created REST endpoints with FastAPI, and added analysis queries.</p>
+                </div>
+                <div>
+                  <span>Challenge</span>
+                  <p>Preserved separate matches that share the same date and team names instead of treating those fields as a unique identifier.</p>
+                </div>
+                <div>
+                  <span>Verification</span>
+                  <p>The current pipeline loaded 337 teams and 47,914 goal events; the relationship checks completed successfully.</p>
+                </div>
+              </div>
+              <ul class="tech-list" aria-label="Soccer Stats Pipeline and API technologies">
+                <li>Python</li><li>SQLite</li><li>FastAPI</li><li>SQL</li><li>ETL</li><li>Data validation</li>
               </ul>
             </div>
           </article>
