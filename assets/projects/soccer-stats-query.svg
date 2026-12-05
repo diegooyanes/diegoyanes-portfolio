@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Soccer statistics SQL query result</title>
+  <desc id="desc">A terminal-style view shows the verified output of the team scoring analysis after the SQLite database was loaded.</desc>
+  <rect width="1200" height="675" fill="#07111f"/>
+  <rect x="48" y="44" width="1104" height="587" rx="18" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <circle cx="84" cy="80" r="8" fill="#ef4444"/><circle cx="112" cy="80" r="8" fill="#f59e0b"/><circle cx="140" cy="80" r="8" fill="#22c55e"/>
+  <text x="600" y="88" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="18">analysis.sql · verified 2026-12-04</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#334155" stroke-width="2"/>
+  <text x="86" y="158" fill="#60a5fa" font-family="Consolas, monospace" font-size="20">$ python -X utf8 -m sqlite3 data/soccer_stats.db</text>
+  <text x="86" y="202" fill="#e2e8f0" font-family="Consolas, monospace" font-size="19">TEAM           MATCHES   GOALS   GOALS / MATCH</text>
+  <line x1="86" y1="220" x2="920" y2="220" stroke="#475569"/>
+  <g fill="#cbd5e1" font-family="Consolas, monospace" font-size="19">
+    <text x="86" y="260">England          1102     2415          2.19</text>
+    <text x="86" y="296">Germany          1039     2334          2.25</text>
+    <text x="86" y="332">Brazil           1067     2324          2.18</text>
+    <text x="86" y="368">Sweden           1109     2185          1.97</text>
+    <text x="86" y="404">Argentina        1079     2058          1.91</text>
+  </g>
+  <text x="86" y="468" fill="#86efac" font-family="Consolas, monospace" font-size="18">✓ Loaded 49,945 matches and 337 teams</text>
+  <text x="86" y="504" fill="#86efac" font-family="Consolas, monospace" font-size="18">✓ Loaded 47,914 goals and 15,613 named players</text>
+  <text x="86" y="540" fill="#86efac" font-family="Consolas, monospace" font-size="18">✓ Database relationships checked: OK</text>
+  <text x="86" y="594" fill="#64748b" font-family="Arial, sans-serif" font-size="17">CSV → Python ETL → SQLite → FastAPI and SQL analysis</text>
+</svg>
